@@ -1,0 +1,12 @@
+{
+  "name": "flagsmith-ab-test-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "simulate": "node simulate.mjs"
+  },
+  "dependencies": {
+    "@flagsmith/flagsmith": "^12.6.0"
+  }
+}
